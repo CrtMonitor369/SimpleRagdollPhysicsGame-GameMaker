@@ -1,0 +1,1 @@
+drag_strength-= 1
