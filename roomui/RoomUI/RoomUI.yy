@@ -1,0 +1,37 @@
+{
+  "$GMRoomUI":"",
+  "%Name":"RoomUI",
+  "children":[
+    {"$GMRUILayer":"v1","%Name":"UILayer_1","alignItems":2,"children":[
+        {"$GMRFlexPanel":"","%Name":"FlexPanel","alignItems":2,"alignSelf":1,"children":[
+            {"$GMRFlexPanel":"","%Name":"FlexPanel_1","alignItems":2,"children":[
+                {"$GMRInstance":"v4","%Name":"inst_70F78EB0","colour":4294967295,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps",},"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_70F78EB0","objectId":{"name":"Obj_Button","path":"objects/Obj_Button/Obj_Button.yy",},"properties":[
+                    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Obj_Button","path":"objects/Obj_Button/Obj_Button.yy",},"propertyId":{"name":"when_pressed","path":"objects/Obj_Button/Obj_Button.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"set_selected_item",},
+                    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Obj_Button","path":"objects/Obj_Button/Obj_Button.yy",},"propertyId":{"name":"arg","path":"objects/Obj_Button/Obj_Button.yy",},"resource":{"name":"Obj_Ball","path":"objects/Obj_Ball/Obj_Ball.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Obj_Ball",},
+                    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Obj_Button","path":"objects/Obj_Button/Obj_Button.yy",},"propertyId":{"name":"text","path":"objects/Obj_Button/Obj_Button.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Ball",},
+                  ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":670.0,"y":34.0,},
+                {"$GMRInstance":"v4","%Name":"inst_4D7665C","colour":4294967295,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps",},"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4D7665C","objectId":{"name":"Obj_Button","path":"objects/Obj_Button/Obj_Button.yy",},"properties":[
+                    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Obj_Button","path":"objects/Obj_Button/Obj_Button.yy",},"propertyId":{"name":"when_pressed","path":"objects/Obj_Button/Obj_Button.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"set_selected_item",},
+                    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Obj_Button","path":"objects/Obj_Button/Obj_Button.yy",},"propertyId":{"name":"arg","path":"objects/Obj_Button/Obj_Button.yy",},"resource":{"name":"Obj_Box","path":"objects/Obj_Box/Obj_Box.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Obj_Box",},
+                    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Obj_Button","path":"objects/Obj_Button/Obj_Button.yy",},"propertyId":{"name":"text","path":"objects/Obj_Button/Obj_Button.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Box",},
+                  ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":670.0,"y":86.0,},
+                {"$GMRInstance":"v4","%Name":"inst_65787CDC","colour":4294967295,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps",},"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_65787CDC","objectId":{"name":"Obj_Button","path":"objects/Obj_Button/Obj_Button.yy",},"properties":[
+                    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Obj_Button","path":"objects/Obj_Button/Obj_Button.yy",},"propertyId":{"name":"when_pressed","path":"objects/Obj_Button/Obj_Button.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"set_selected_item",},
+                    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Obj_Button","path":"objects/Obj_Button/Obj_Button.yy",},"propertyId":{"name":"arg","path":"objects/Obj_Button/Obj_Button.yy",},"resource":{"name":"Obj_Plank","path":"objects/Obj_Plank/Obj_Plank.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Obj_Plank",},
+                    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Obj_Button","path":"objects/Obj_Button/Obj_Button.yy",},"propertyId":{"name":"text","path":"objects/Obj_Button/Obj_Button.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Plank",},
+                  ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":670.0,"y":136.0,},
+              ],"flexDirection":0,"height":{"unit":3,"value":64.0,},"justifyContent":1,"name":"FlexPanel_1","nodeColour":4293019890,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":3,"value":64.0,},},
+          ],"flexDirection":0,"height":{"unit":3,"value":65.0,},"justifyContent":1,"name":"FlexPanel","nodeColour":4282970800,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":3,"value":65.0,},},
+      ],"flexDirection":2,"gridX":32,"gridY":32,"justifyContent":1,"name":"UILayer_1","nodeColour":4294082376,"resourceType":"GMRUILayer","resourceVersion":"2.0",},
+  ],
+  "locked":false,
+  "name":"RoomUI",
+  "parent":{
+    "name":"Simple Ragdoll Physics Game",
+    "path":"Simple Ragdoll Physics Game.yyp",
+  },
+  "resourceType":"GMRoomUI",
+  "resourceVersion":"2.0",
+  "viewspaceChildren":[],
+  "visible":true,
+}

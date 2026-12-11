@@ -1,1 +1,0 @@
-object_to_spawn = Obj_Plank

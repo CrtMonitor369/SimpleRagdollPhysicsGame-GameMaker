@@ -1,5 +1,5 @@
 
-if(Obj_DragObjectManager.selected_object == noone)
+if(Obj_GameManager.selected_object == noone)
 {
-	Obj_DragObjectManager.selected_object = id
+	Obj_GameManager.selected_object = id
 }
